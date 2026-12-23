@@ -2,9 +2,9 @@
   "metadata": {
     "schema_version": "2.0",
     "repo": "XiongWenye/shanghaitech-course-database",
-    "generated_at": "2026-11-02T16:17:00.747269+00:00",
+    "generated_at": "2026-12-23T11:35:59.489815+00:00",
     "total_courses": 59,
-    "total_files": 1810,
+    "total_files": 1811,
     "total_exams": 621,
     "total_solutions": 111
   },
@@ -9315,9 +9315,14 @@
           "name": "greedy_UCB.png",
           "rel_path": "面向信息科学的概率论与数理统计/大作业与项目/Bandit_Learning_多臂老虎机学习/Part_I_Classical_Bandit_Algorithms/picture/greedy_UCB.png",
           "url": "https://github.com/XiongWenye/shanghaitech-course-database/blob/main/%E9%9D%A2%E5%90%91%E4%BF%A1%E6%81%AF%E7%A7%91%E5%AD%A6%E7%9A%84%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1/%E5%A4%A7%E4%BD%9C%E4%B8%9A%E4%B8%8E%E9%A1%B9%E7%9B%AE/Bandit_Learning_%E5%A4%9A%E8%87%82%E8%80%81%E8%99%8E%E6%9C%BA%E5%AD%A6%E4%B9%A0/Part_I_Classical_Bandit_Algorithms/picture/greedy_UCB.png"
+        },
+        {
+          "name": "SI140A_GitHub补充资料索引_2026-11-17.md",
+          "rel_path": "面向信息科学的概率论与数理统计/教材与参考资料/SI140A_GitHub补充资料索引_2026-11-17.md",
+          "url": "https://github.com/XiongWenye/shanghaitech-course-database/blob/main/%E9%9D%A2%E5%90%91%E4%BF%A1%E6%81%AF%E7%A7%91%E5%AD%A6%E7%9A%84%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1/%E6%95%99%E6%9D%90%E4%B8%8E%E5%8F%82%E8%80%83%E8%B5%84%E6%96%99/SI140A_GitHub%E8%A1%A5%E5%85%85%E8%B5%84%E6%96%99%E7%B4%A2%E5%BC%95_2026-11-17.md"
         }
       ],
-      "total_files": 62
+      "total_files": 63
     },
     "高等数学I": {
       "course_type": "theory",
